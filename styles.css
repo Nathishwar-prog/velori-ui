@@ -1,0 +1,319 @@
+/* ========================================
+   VELORI UI — DESIGN TOKENS
+======================================== */
+
+:root {
+  /* Brand Colors */
+  --vl-primary: #4f46e5;
+  --vl-primary-hover: #4338ca;
+  --vl-primary-active: #3730a3;
+  --vl-primary-fg: #ffffff;
+
+  --vl-secondary: #0f172a;
+  --vl-secondary-hover: #1e293b;
+  --vl-secondary-fg: #ffffff;
+
+  /* Semantic Colors */
+  --vl-success: #15803d;
+  --vl-success-hover: #166534;
+
+  --vl-danger: #dc2626;
+  --vl-danger-hover: #b91c1c;
+
+  --vl-warning: #f59e0b;
+  --vl-info: #2563eb;
+
+  /* Surface Colors */
+  --vl-bg: #ffffff;
+  --vl-fg: #0f172a;
+
+  --vl-muted: #f1f5f9;
+  --vl-muted-fg: #64748b;
+
+  --vl-border: #e2e8f0;
+
+  /* Typography */
+  --vl-font: inherit;
+
+  --vl-text-xs: 12px;
+  --vl-text-sm: 14px;
+  --vl-text-md: 16px;
+  --vl-text-lg: 18px;
+  --vl-text-xl: 20px;
+
+  --vl-weight-normal: 400;
+  --vl-weight-medium: 500;
+  --vl-weight-semibold: 600;
+  --vl-weight-bold: 700;
+
+  /* Spacing */
+  --vl-space-1: 4px;
+  --vl-space-2: 8px;
+  --vl-space-3: 12px;
+  --vl-space-4: 16px;
+  --vl-space-5: 20px;
+  --vl-space-6: 24px;
+  --vl-space-8: 32px;
+
+  /* Border Radius */
+  --vl-radius-sm: 4px;
+  --vl-radius-md: 8px;
+  --vl-radius-lg: 12px;
+  --vl-radius-xl: 16px;
+  --vl-radius-full: 9999px;
+
+  /* Shadows */
+  --vl-shadow-sm: 0 1px 2px rgb(0 0 0 / 5%);
+  --vl-shadow-md: 0 4px 6px rgb(0 0 0 / 10%);
+  --vl-shadow-lg: 0 10px 15px rgb(0 0 0 / 15%);
+
+  /* Transitions */
+  --vl-transition: 150ms ease;
+  --vl-transition-slow: 300ms ease;
+}
+
+/* ========================================
+   DARK THEME
+======================================== */
+
+[data-vl-theme="dark"] {
+  --vl-primary: #6366f1;
+  --vl-primary-hover: #4f46e5;
+  --vl-primary-active: #4338ca;
+
+  --vl-secondary: #e2e8f0;
+  --vl-secondary-hover: #cbd5e1;
+  --vl-secondary-fg: #0f172a;
+
+  --vl-bg: #0f172a;
+  --vl-fg: #f8fafc;
+
+  --vl-muted: #1e293b;
+  --vl-muted-fg: #94a3b8;
+
+  --vl-border: #334155;
+}
+
+/* ========================================
+   BUTTON — BASE
+======================================== */
+
+.vl-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--vl-space-2);
+
+  font-family: var(--vl-font);
+  font-weight: var(--vl-weight-medium);
+  line-height: 1.5;
+
+  border: 1px solid transparent;
+  border-radius: var(--vl-radius-md);
+
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+
+  transition:
+    background-color var(--vl-transition),
+    color var(--vl-transition),
+    border-color var(--vl-transition),
+    box-shadow var(--vl-transition);
+}
+
+/* ========================================
+   BUTTON — VARIANTS
+======================================== */
+
+/* Primary */
+
+.vl-button-primary {
+  background-color: var(--vl-primary);
+  color: var(--vl-primary-fg);
+}
+
+.vl-button-primary:not(:disabled):hover {
+  background-color: var(--vl-primary-hover);
+}
+
+.vl-button-primary:not(:disabled):active {
+  background-color: var(--vl-primary-active);
+}
+
+/* Secondary */
+
+.vl-button-secondary {
+  background-color: var(--vl-secondary);
+  color: var(--vl-secondary-fg);
+}
+
+.vl-button-secondary:not(:disabled):hover {
+  background-color: var(--vl-secondary-hover);
+}
+
+/* Outline */
+
+.vl-button-outline {
+  background-color: transparent;
+  border-color: var(--vl-border);
+  color: var(--vl-fg);
+}
+
+.vl-button-outline:not(:disabled):hover {
+  background-color: var(--vl-muted);
+}
+
+/* Ghost */
+
+.vl-button-ghost {
+  background-color: transparent;
+  color: var(--vl-fg);
+}
+
+.vl-button-ghost:not(:disabled):hover {
+  background-color: var(--vl-muted);
+}
+
+/* Danger */
+
+.vl-button-danger {
+  background-color: var(--vl-danger);
+  color: #ffffff;
+}
+
+.vl-button-danger:not(:disabled):hover {
+  background-color: var(--vl-danger-hover);
+}
+
+/* Success */
+
+.vl-button-success {
+  background-color: var(--vl-success);
+  color: #ffffff;
+}
+
+.vl-button-success:not(:disabled):hover {
+  background-color: var(--vl-success-hover);
+}
+
+/* Link */
+
+.vl-button-link {
+  background-color: transparent;
+  color: var(--vl-primary);
+}
+
+.vl-button-link:not(:disabled):hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ========================================
+   BUTTON — SIZES
+======================================== */
+
+.vl-button-xs {
+  min-height: 28px;
+  padding: 4px 8px;
+  font-size: var(--vl-text-xs);
+}
+
+.vl-button-sm {
+  min-height: 32px;
+  padding: 6px 12px;
+  font-size: var(--vl-text-sm);
+}
+
+.vl-button-md {
+  min-height: 40px;
+  padding: 8px 16px;
+  font-size: var(--vl-text-sm);
+}
+
+.vl-button-lg {
+  min-height: 44px;
+  padding: 10px 20px;
+  font-size: var(--vl-text-md);
+}
+
+.vl-button-xl {
+  min-height: 48px;
+  padding: 12px 24px;
+  font-size: var(--vl-text-lg);
+}
+
+.vl-button-icon {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+}
+
+/* ========================================
+   BUTTON — MODIFIERS
+======================================== */
+
+.vl-button-full {
+  width: 100%;
+}
+
+.vl-button-rounded {
+  border-radius: var(--vl-radius-full);
+}
+
+/* ========================================
+   BUTTON — INTERACTION STATES
+======================================== */
+
+.vl-button:focus-visible {
+  outline: 2px solid var(--vl-primary);
+  outline-offset: 3px;
+}
+
+.vl-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.vl-button-loading {
+  cursor: wait;
+}
+
+/* ========================================
+   LOADING SPINNER
+======================================== */
+
+.vl-spinner {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 1em;
+  height: 1em;
+
+  box-sizing: border-box;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: var(--vl-radius-full);
+
+  animation: vl-spin 700ms linear infinite;
+}
+
+@keyframes vl-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .vl-button {
+    transition: none;
+  }
+
+  .vl-spinner {
+    animation: none;
+  }
+}
