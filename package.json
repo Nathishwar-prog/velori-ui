@@ -15,19 +15,51 @@
       "types": "./dist/hooks/index.d.ts",
       "import": "./dist/hooks/index.js"
     },
-    "./styles.css": "./styles.css"
+    "./styles.css": "./styles.css",
+    "./icons": {
+      "types": "./dist/icons/index.d.ts",
+      "import": "./dist/icons/index.js"
+    },
+    "./components/button": {
+      "types": "./dist/components/button/index.d.ts",
+      "import": "./dist/components/button/index.js"
+    },
+    "./combobox": {
+      "types": "./dist/components/combobox.d.ts",
+      "import": "./dist/components/combobox.js"
+    },
+    "./data-table": {
+      "types": "./dist/components/data-table.d.ts",
+      "import": "./dist/components/data-table.js"
+    },
+    "./command-palette": {
+      "types": "./dist/components/command-palette.d.ts",
+      "import": "./dist/components/command-palette.js"
+    }
   },
   "files": [
     "dist",
-    "styles.css"
+    "styles.css",
+    "docs/*.md",
+    "docs/contrast.json",
+    "public-api.json",
+    "THIRD_PARTY_NOTICES.md",
+    "examples"
   ],
   "sideEffects": [
     "**/*.css"
   ],
   "scripts": {
-    "build": "tsc",
+    "build": "node scripts/build.mjs",
     "typecheck": "tsc --noEmit",
-    "prepack": "npm run build"
+    "prepack": "npm run build",
+    "lint": "eslint src tests",
+    "test": "vitest run",
+    "test:browser": "playwright test",
+    "validate:package": "node scripts/validate-package.mjs",
+    "format:check": "prettier --check src tests scripts examples styles.css",
+    "test:contrast": "node scripts/contrast.mjs",
+    "typecheck:examples": "tsc -p tsconfig.check.json"
   },
   "peerDependencies": {
     "react": "^18.0.0 || ^19.0.0",
@@ -35,13 +67,31 @@
   },
   "license": "MIT",
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
+    "axe-core": "^4.14.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "jsdom": "^31.3.0",
+    "prettier": "^3.10.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "typescript": "^7.1.2"
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
   },
   "publishConfig": {
     "access": "public"
+  },
+  "dependencies": {
+    "lucide-react": "^1.94.0",
+    "radix-ui": "^1.9.1",
+    "react-aria-components": "^1.23.0"
   }
 }

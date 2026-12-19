@@ -1,0 +1,107 @@
+[
+  {
+    "name": "light text",
+    "foreground": "#18191b",
+    "background": "#ffffff",
+    "ratio": 17.59,
+    "minimum": 4.5
+  },
+  {
+    "name": "light muted",
+    "foreground": "#626168",
+    "background": "#ffffff",
+    "ratio": 6.12,
+    "minimum": 4.5
+  },
+  {
+    "name": "light canvas text",
+    "foreground": "#18191b",
+    "background": "#f7f6f2",
+    "ratio": 16.27,
+    "minimum": 4.5
+  },
+  {
+    "name": "dark text",
+    "foreground": "#f5f4f7",
+    "background": "#1b1c20",
+    "ratio": 15.54,
+    "minimum": 4.5
+  },
+  {
+    "name": "dark muted",
+    "foreground": "#b6b2c2",
+    "background": "#1b1c20",
+    "ratio": 8.22,
+    "minimum": 4.5
+  },
+  {
+    "name": "primary button",
+    "foreground": "#ffffff",
+    "background": "#7057e8",
+    "ratio": 4.98,
+    "minimum": 4.5
+  },
+  {
+    "name": "primary hover",
+    "foreground": "#ffffff",
+    "background": "#6044d1",
+    "ratio": 6.47,
+    "minimum": 4.5
+  },
+  {
+    "name": "success button",
+    "foreground": "#ffffff",
+    "background": "#15803d",
+    "ratio": 5.02,
+    "minimum": 4.5
+  },
+  {
+    "name": "danger button",
+    "foreground": "#ffffff",
+    "background": "#dc2626",
+    "ratio": 4.83,
+    "minimum": 4.5
+  },
+  {
+    "name": "light error",
+    "foreground": "#b91c1c",
+    "background": "#ffffff",
+    "ratio": 6.47,
+    "minimum": 4.5
+  },
+  {
+    "name": "dark error",
+    "foreground": "#ffa7ab",
+    "background": "#1b1c20",
+    "ratio": 9.22,
+    "minimum": 4.5
+  },
+  {
+    "name": "light link",
+    "foreground": "#7057e8",
+    "background": "#ffffff",
+    "ratio": 4.98,
+    "minimum": 4.5
+  },
+  {
+    "name": "dark link",
+    "foreground": "#b4a5ff",
+    "background": "#1b1c20",
+    "ratio": 7.92,
+    "minimum": 4.5
+  },
+  {
+    "name": "light control boundary",
+    "foreground": "#827e8e",
+    "background": "#ffffff",
+    "ratio": 3.94,
+    "minimum": 3
+  },
+  {
+    "name": "dark control boundary",
+    "foreground": "#908b9c",
+    "background": "#1b1c20",
+    "ratio": 5.15,
+    "minimum": 3
+  }
+]

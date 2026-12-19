@@ -1,0 +1,2213 @@
+[
+  {
+    "name": "Button",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/button/Button.tsx",
+    "category": "Button",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ButtonProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/button/Button.tsx",
+    "category": "Button",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ButtonVariant",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/button/Button.tsx",
+    "category": "Button",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ButtonSize",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/button/Button.tsx",
+    "category": "Button",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "IconButton",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ButtonGroup",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Link",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Input",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Textarea",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Label",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Field",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Checkbox",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "RadioGroup",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "RadioGroupItem",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Switch",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Select",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Slider",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "OTPInput",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Card",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Badge",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Avatar",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AvatarGroup",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Separator",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Skeleton",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Spinner",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "EmptyState",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Alert",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Progress",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "StatCard",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Table",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TableHead",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TableBody",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TableRow",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TableHeader",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TableCell",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TableCaption",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "FieldProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "SliderProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "OTPInputProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AvatarProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/core.tsx",
+    "category": "core",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Tabs",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TabsList",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TabsTrigger",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TabsContent",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Accordion",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AccordionItem",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AccordionTrigger",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AccordionContent",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Breadcrumb",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "BreadcrumbList",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "BreadcrumbItem",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Pagination",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Stepper",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Timeline",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TimelineItem",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "PaginationProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "StepItem",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/navigation.tsx",
+    "category": "navigation",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Dialog",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DialogTrigger",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DialogClose",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DialogPortal",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DialogTitle",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DialogDescription",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DialogContent",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AlertDialog",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AlertDialogTrigger",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AlertDialogPortal",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AlertDialogTitle",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AlertDialogDescription",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AlertDialogAction",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AlertDialogCancel",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AlertDialogContent",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Drawer",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DrawerTrigger",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DrawerClose",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DrawerTitle",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DrawerDescription",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DrawerContent",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Popover",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "PopoverTrigger",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "PopoverClose",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "PopoverPortal",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "PopoverAnchor",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "PopoverContent",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DropdownMenu",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DropdownMenuTrigger",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DropdownMenuPortal",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DropdownMenuGroup",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DropdownMenuContent",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DropdownMenuItem",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DropdownMenuLabel",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DropdownMenuSeparator",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TooltipProvider",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TooltipRoot",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TooltipTrigger",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TooltipPortal",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TooltipContent",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Tooltip",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ToastProvider",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Toast",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ToastTitle",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ToastDescription",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ToastAction",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ToastClose",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ToastViewport",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/overlays.tsx",
+    "category": "overlays",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "CopyButton",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/products.tsx",
+    "category": "products",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "PasswordInput",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/products.tsx",
+    "category": "products",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "SearchInput",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/products.tsx",
+    "category": "products",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "FileUpload",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/products.tsx",
+    "category": "products",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AsyncButton",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/products.tsx",
+    "category": "products",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "CopyButtonProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/products.tsx",
+    "category": "products",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "SearchInputProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/products.tsx",
+    "category": "products",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "FileUploadProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/products.tsx",
+    "category": "products",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "FileRejection",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/products.tsx",
+    "category": "products",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AsyncButtonProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/products.tsx",
+    "category": "products",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "SpotlightCard",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "BorderBeam",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AnimatedTabs",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AnimatedTabsList",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AnimatedTabsTrigger",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AnimatedTabsContent",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Reveal",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "NumberTicker",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "CopyCommand",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ComponentPreview",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "BentoGrid",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "BentoItem",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AnimatedList",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "SpotlightCardProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "BorderBeamProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "RevealProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "NumberTickerProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "CopyCommandProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ComponentPreviewProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "AnimatedListProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/signature.tsx",
+    "category": "signature",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "useDebounce",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/useDebounce.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useControllableState",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/state.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useToggle",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/state.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useDisclosure",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/state.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "usePrevious",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/state.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useDebounceValue",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/useDebounce.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useDebouncedCallback",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/timing.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useThrottledCallback",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/timing.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useInterval",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/timing.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useTimeout",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/timing.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useMediaQuery",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/browser.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useReducedMotion",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/browser.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useLocalStorage",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/browser.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useSessionStorage",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/browser.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useClipboard",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/browser.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useEventListener",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/browser.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useOnClickOutside",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/browser.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useIntersectionObserver",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/browser.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useResizeObserver",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/browser.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useOnlineStatus",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/browser.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "usePageVisibility",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/browser.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "StorageOptions",
+    "kind": "type",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/browser.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useHotkeys",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/interaction.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useFocusReturn",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/interaction.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "useScrollLock",
+    "kind": "value",
+    "import": "@velori/ui/hooks",
+    "source": "src/hooks/interaction.ts",
+    "category": "hooks",
+    "documentation": "docs/hooks.md",
+    "examples": [
+      "docs/hooks.md"
+    ]
+  },
+  {
+    "name": "ArrowLeft",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ArrowRight",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ArrowUp",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ArrowDown",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ChevronDown",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ChevronRight",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Check",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "X",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Plus",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Minus",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Search",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Copy",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ExternalLink",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Menu",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Settings",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Sun",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Moon",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Upload",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Download",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Info",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "TriangleAlert",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "CircleX",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Eye",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "EyeOff",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "LoaderCircle",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "dependency:lucide-react/dist/lucide-react.d.ts",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "IconProps",
+    "kind": "type",
+    "import": "@velori/ui/icons",
+    "source": "src/icons/index.tsx",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Icon",
+    "kind": "value",
+    "import": "@velori/ui/icons",
+    "source": "src/icons/index.tsx",
+    "category": "icons",
+    "documentation": "docs/integration.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Button",
+    "kind": "value",
+    "import": "@velori/ui/components/button",
+    "source": "src/components/button/Button.tsx",
+    "category": "Button",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ButtonProps",
+    "kind": "type",
+    "import": "@velori/ui/components/button",
+    "source": "src/components/button/Button.tsx",
+    "category": "Button",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ButtonVariant",
+    "kind": "type",
+    "import": "@velori/ui/components/button",
+    "source": "src/components/button/Button.tsx",
+    "category": "Button",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ButtonSize",
+    "kind": "type",
+    "import": "@velori/ui/components/button",
+    "source": "src/components/button/Button.tsx",
+    "category": "Button",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ComboboxOption",
+    "kind": "type",
+    "import": "@velori/ui/combobox",
+    "source": "src/components/combobox.tsx",
+    "category": "combobox",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ComboboxProps",
+    "kind": "type",
+    "import": "@velori/ui/combobox",
+    "source": "src/components/combobox.tsx",
+    "category": "combobox",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "Combobox",
+    "kind": "value",
+    "import": "@velori/ui/combobox",
+    "source": "src/components/combobox.tsx",
+    "category": "combobox",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DataTable",
+    "kind": "value",
+    "import": "@velori/ui/data-table",
+    "source": "src/components/data-table.tsx",
+    "category": "data-table",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DataTableColumn",
+    "kind": "type",
+    "import": "@velori/ui/data-table",
+    "source": "src/components/data-table.tsx",
+    "category": "data-table",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DataTableSort",
+    "kind": "type",
+    "import": "@velori/ui/data-table",
+    "source": "src/components/data-table.tsx",
+    "category": "data-table",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "DataTableProps",
+    "kind": "type",
+    "import": "@velori/ui/data-table",
+    "source": "src/components/data-table.tsx",
+    "category": "data-table",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "CommandPalette",
+    "kind": "value",
+    "import": "@velori/ui/command-palette",
+    "source": "src/components/command-palette.tsx",
+    "category": "command-palette",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "CommandItem",
+    "kind": "type",
+    "import": "@velori/ui/command-palette",
+    "source": "src/components/command-palette.tsx",
+    "category": "command-palette",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "CommandPaletteProps",
+    "kind": "type",
+    "import": "@velori/ui/command-palette",
+    "source": "src/components/command-palette.tsx",
+    "category": "command-palette",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  }
+]

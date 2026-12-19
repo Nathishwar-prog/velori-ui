@@ -1,29 +1,14 @@
 "use client";
 
-import type {
-  ComponentPropsWithRef,
-  ReactNode,
-} from "react";
+import { forwardRef } from "react";
+import type { ComponentPropsWithRef, ReactNode } from "react";
 
 export type ButtonVariant =
-  | "primary"
-  | "secondary"
-  | "outline"
-  | "ghost"
-  | "danger"
-  | "success"
-  | "link";
+  "primary" | "secondary" | "outline" | "ghost" | "danger" | "success" | "link";
 
-export type ButtonSize =
-  | "xs"
-  | "sm"
-  | "md"
-  | "lg"
-  | "xl"
-  | "icon";
+export type ButtonSize = "xs" | "sm" | "md" | "lg" | "xl" | "icon";
 
-export interface ButtonProps
-  extends ComponentPropsWithRef<"button"> {
+export interface ButtonProps extends ComponentPropsWithRef<"button"> {
   variant?: ButtonVariant;
   size?: ButtonSize;
   loading?: boolean;
@@ -34,59 +19,58 @@ export interface ButtonProps
   rightIcon?: ReactNode;
 }
 
-export function Button({
-  variant = "primary",
-  size = "md",
-  loading = false,
-  loadingText,
-  fullWidth = false,
-  rounded = false,
-  leftIcon,
-  rightIcon,
-  disabled = false,
-  className,
-  type = "button",
-  children,
-  ref,
-  ...props
-}: ButtonProps) {
-  const classes = [
-    "vl-button",
-    `vl-button-${variant}`,
-    `vl-button-${size}`,
-    fullWidth && "vl-button-full",
-    rounded && "vl-button-rounded",
-    loading && "vl-button-loading",
-    className,
-  ]
-    .filter(Boolean)
-    .join(" ");
+export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
+  function Button(
+    {
+      variant = "primary",
+      size = "md",
+      loading = false,
+      loadingText,
+      fullWidth = false,
+      rounded = false,
+      leftIcon,
+      rightIcon,
+      disabled = false,
+      className,
+      type = "button",
+      children,
+      ...props
+    },
+    ref,
+  ) {
+    const classes = [
+      "vl-button",
+      `vl-button-${variant}`,
+      `vl-button-${size}`,
+      fullWidth && "vl-button-full",
+      rounded && "vl-button-rounded",
+      loading && "vl-button-loading",
+      className,
+    ]
+      .filter(Boolean)
+      .join(" ");
 
-  return (
-    <button
-      {...props}
-      ref={ref}
-      type={type}
-      className={classes}
-      disabled={disabled || loading}
-      aria-busy={loading || undefined}
-    >
-      {loading ? (
-        <span
-          className="vl-spinner"
-          aria-hidden="true"
-        />
-      ) : (
-        leftIcon
-      )}
+    return (
+      <button
+        {...props}
+        ref={ref}
+        type={type}
+        className={classes}
+        disabled={disabled || loading}
+        aria-busy={loading || props["aria-busy"] || undefined}
+      >
+        {loading ? (
+          <span className="vl-spinner" aria-hidden="true" />
+        ) : (
+          leftIcon
+        )}
 
-      {loading
-        ? loadingText ?? children
-        : children}
+        {loading ? (loadingText ?? children) : children}
 
-      {!loading && rightIcon}
-    </button>
-  );
-}
+        {!loading && rightIcon}
+      </button>
+    );
+  },
+);
 
 Button.displayName = "Button";
