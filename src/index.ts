@@ -1,152 +1,139 @@
-export { Button } from "./components/button/index.js";
+export { AsyncButton } from "./components/actions/AsyncButton.js";
+export type { AsyncButtonProps } from "./components/actions/AsyncButton.js";
+export { Button } from "./components/actions/Button.js";
 export type {
   ButtonProps,
-  ButtonVariant,
   ButtonSize,
-} from "./components/button/index.js";
-export {
-  IconButton,
-  ButtonGroup,
-  Link,
-  Input,
-  Textarea,
-  Label,
-  Field,
-  Checkbox,
-  RadioGroup,
-  RadioGroupItem,
-  Switch,
-  Select,
-  Slider,
-  OTPInput,
-  Card,
-  Badge,
-  Avatar,
-  AvatarGroup,
-  Separator,
-  Skeleton,
-  Spinner,
-  EmptyState,
-  Alert,
-  Progress,
-  StatCard,
-  Table,
-  TableHead,
-  TableBody,
-  TableRow,
-  TableHeader,
-  TableCell,
-  TableCaption,
-} from "./components/core.js";
+  ButtonVariant,
+} from "./components/actions/Button.js";
+export { ButtonGroup } from "./components/actions/ButtonGroup.js";
+export { CopyButton } from "./components/actions/CopyButton.js";
+export type { CopyButtonProps } from "./components/actions/CopyButton.js";
+export { IconButton } from "./components/actions/IconButton.js";
+export { Link } from "./components/actions/Link.js";
+export { Alert } from "./components/display/Alert.js";
+export { Avatar } from "./components/display/Avatar.js";
+export type { AvatarProps } from "./components/display/Avatar.js";
+export { AvatarGroup } from "./components/display/AvatarGroup.js";
+export { Badge } from "./components/display/Badge.js";
+export { Card } from "./components/display/Card.js";
+export { EmptyState } from "./components/display/EmptyState.js";
+export { Progress } from "./components/display/Progress.js";
+export { Separator } from "./components/display/Separator.js";
+export { Skeleton } from "./components/display/Skeleton.js";
+export { Spinner } from "./components/display/Spinner.js";
+export { StatCard } from "./components/display/StatCard.js";
+export { Table } from "./components/display/Table.js";
+export { TableBody } from "./components/display/TableBody.js";
+export { TableCaption } from "./components/display/TableCaption.js";
+export { TableCell } from "./components/display/TableCell.js";
+export { TableHead } from "./components/display/TableHead.js";
+export { TableHeader } from "./components/display/TableHeader.js";
+export { TableRow } from "./components/display/TableRow.js";
+export { Checkbox } from "./components/forms/Checkbox.js";
+export { Field } from "./components/forms/Field.js";
+export type { FieldProps } from "./components/forms/Field.js";
+export { FileUpload } from "./components/forms/FileUpload.js";
 export type {
-  FieldProps,
-  SliderProps,
-  OTPInputProps,
-  AvatarProps,
-} from "./components/core.js";
-export {
-  Tabs,
-  TabsList,
-  TabsTrigger,
-  TabsContent,
-  Accordion,
-  AccordionItem,
-  AccordionTrigger,
-  AccordionContent,
-  Breadcrumb,
-  BreadcrumbList,
-  BreadcrumbItem,
-  Pagination,
-  Stepper,
-  Timeline,
-  TimelineItem,
-} from "./components/navigation.js";
-export type { PaginationProps, StepItem } from "./components/navigation.js";
-export {
-  Dialog,
-  DialogTrigger,
-  DialogClose,
-  DialogPortal,
-  DialogTitle,
-  DialogDescription,
-  DialogContent,
-  AlertDialog,
-  AlertDialogTrigger,
-  AlertDialogPortal,
-  AlertDialogTitle,
-  AlertDialogDescription,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  Drawer,
-  DrawerTrigger,
-  DrawerClose,
-  DrawerTitle,
-  DrawerDescription,
-  DrawerContent,
-  Popover,
-  PopoverTrigger,
-  PopoverClose,
-  PopoverPortal,
-  PopoverAnchor,
-  PopoverContent,
-  DropdownMenu,
-  DropdownMenuTrigger,
-  DropdownMenuPortal,
-  DropdownMenuGroup,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuLabel,
-  DropdownMenuSeparator,
-  TooltipProvider,
-  TooltipRoot,
-  TooltipTrigger,
-  TooltipPortal,
-  TooltipContent,
-  Tooltip,
-  ToastProvider,
-  Toast,
-  ToastTitle,
-  ToastDescription,
-  ToastAction,
-  ToastClose,
-  ToastViewport,
-} from "./components/overlays.js";
-export {
-  CopyButton,
-  PasswordInput,
-  SearchInput,
-  FileUpload,
-  AsyncButton,
-} from "./components/products.js";
-export type {
-  CopyButtonProps,
-  SearchInputProps,
-  FileUploadProps,
   FileRejection,
-  AsyncButtonProps,
-} from "./components/products.js";
-export {
-  SpotlightCard,
-  BorderBeam,
-  AnimatedTabs,
-  AnimatedTabsList,
-  AnimatedTabsTrigger,
-  AnimatedTabsContent,
-  Reveal,
-  NumberTicker,
-  CopyCommand,
-  ComponentPreview,
-  BentoGrid,
-  BentoItem,
-  AnimatedList,
-} from "./components/signature.js";
-export type {
-  SpotlightCardProps,
-  BorderBeamProps,
-  RevealProps,
-  NumberTickerProps,
-  CopyCommandProps,
-  ComponentPreviewProps,
-  AnimatedListProps,
-} from "./components/signature.js";
+  FileUploadProps,
+} from "./components/forms/FileUpload.js";
+export { Input } from "./components/forms/Input.js";
+export { Label } from "./components/forms/Label.js";
+export { OTPInput } from "./components/forms/OTPInput.js";
+export type { OTPInputProps } from "./components/forms/OTPInput.js";
+export { PasswordInput } from "./components/forms/PasswordInput.js";
+export { RadioGroup } from "./components/forms/RadioGroup.js";
+export { RadioGroupItem } from "./components/forms/RadioGroupItem.js";
+export { SearchInput } from "./components/forms/SearchInput.js";
+export type { SearchInputProps } from "./components/forms/SearchInput.js";
+export { Select } from "./components/forms/Select.js";
+export { Slider } from "./components/forms/Slider.js";
+export type { SliderProps } from "./components/forms/Slider.js";
+export { Switch } from "./components/forms/Switch.js";
+export { Textarea } from "./components/forms/Textarea.js";
+export { Accordion } from "./components/navigation/Accordion.js";
+export { AccordionContent } from "./components/navigation/AccordionContent.js";
+export { AccordionItem } from "./components/navigation/AccordionItem.js";
+export { AccordionTrigger } from "./components/navigation/AccordionTrigger.js";
+export { Breadcrumb } from "./components/navigation/Breadcrumb.js";
+export { BreadcrumbItem } from "./components/navigation/BreadcrumbItem.js";
+export { BreadcrumbList } from "./components/navigation/BreadcrumbList.js";
+export { Pagination } from "./components/navigation/Pagination.js";
+export type { PaginationProps } from "./components/navigation/Pagination.js";
+export { Stepper } from "./components/navigation/Stepper.js";
+export type { StepItem } from "./components/navigation/Stepper.js";
+export { Tabs } from "./components/navigation/Tabs.js";
+export { TabsContent } from "./components/navigation/TabsContent.js";
+export { TabsList } from "./components/navigation/TabsList.js";
+export { TabsTrigger } from "./components/navigation/TabsTrigger.js";
+export { Timeline } from "./components/navigation/Timeline.js";
+export { TimelineItem } from "./components/navigation/TimelineItem.js";
+export { AlertDialog } from "./components/overlays/AlertDialog.js";
+export { AlertDialogAction } from "./components/overlays/AlertDialogAction.js";
+export { AlertDialogCancel } from "./components/overlays/AlertDialogCancel.js";
+export { AlertDialogContent } from "./components/overlays/AlertDialogContent.js";
+export { AlertDialogDescription } from "./components/overlays/AlertDialogDescription.js";
+export { AlertDialogPortal } from "./components/overlays/AlertDialogPortal.js";
+export { AlertDialogTitle } from "./components/overlays/AlertDialogTitle.js";
+export { AlertDialogTrigger } from "./components/overlays/AlertDialogTrigger.js";
+export { Dialog } from "./components/overlays/Dialog.js";
+export { DialogClose } from "./components/overlays/DialogClose.js";
+export { DialogContent } from "./components/overlays/DialogContent.js";
+export { DialogDescription } from "./components/overlays/DialogDescription.js";
+export { DialogPortal } from "./components/overlays/DialogPortal.js";
+export { DialogTitle } from "./components/overlays/DialogTitle.js";
+export { DialogTrigger } from "./components/overlays/DialogTrigger.js";
+export { Drawer } from "./components/overlays/Drawer.js";
+export { DrawerClose } from "./components/overlays/DrawerClose.js";
+export { DrawerContent } from "./components/overlays/DrawerContent.js";
+export { DrawerDescription } from "./components/overlays/DrawerDescription.js";
+export { DrawerTitle } from "./components/overlays/DrawerTitle.js";
+export { DrawerTrigger } from "./components/overlays/DrawerTrigger.js";
+export { DropdownMenu } from "./components/overlays/DropdownMenu.js";
+export { DropdownMenuContent } from "./components/overlays/DropdownMenuContent.js";
+export { DropdownMenuGroup } from "./components/overlays/DropdownMenuGroup.js";
+export { DropdownMenuItem } from "./components/overlays/DropdownMenuItem.js";
+export { DropdownMenuLabel } from "./components/overlays/DropdownMenuLabel.js";
+export { DropdownMenuPortal } from "./components/overlays/DropdownMenuPortal.js";
+export { DropdownMenuSeparator } from "./components/overlays/DropdownMenuSeparator.js";
+export { DropdownMenuTrigger } from "./components/overlays/DropdownMenuTrigger.js";
+export { Popover } from "./components/overlays/Popover.js";
+export { PopoverAnchor } from "./components/overlays/PopoverAnchor.js";
+export { PopoverClose } from "./components/overlays/PopoverClose.js";
+export { PopoverContent } from "./components/overlays/PopoverContent.js";
+export { PopoverPortal } from "./components/overlays/PopoverPortal.js";
+export { PopoverTrigger } from "./components/overlays/PopoverTrigger.js";
+export { Toast } from "./components/overlays/Toast.js";
+export { ToastAction } from "./components/overlays/ToastAction.js";
+export { ToastClose } from "./components/overlays/ToastClose.js";
+export { ToastDescription } from "./components/overlays/ToastDescription.js";
+export { ToastProvider } from "./components/overlays/ToastProvider.js";
+export { ToastTitle } from "./components/overlays/ToastTitle.js";
+export { ToastViewport } from "./components/overlays/ToastViewport.js";
+export { Tooltip } from "./components/overlays/Tooltip.js";
+export { TooltipContent } from "./components/overlays/TooltipContent.js";
+export { TooltipPortal } from "./components/overlays/TooltipPortal.js";
+export { TooltipProvider } from "./components/overlays/TooltipProvider.js";
+export { TooltipRoot } from "./components/overlays/TooltipRoot.js";
+export { TooltipTrigger } from "./components/overlays/TooltipTrigger.js";
+export { AnimatedList } from "./components/signature/AnimatedList.js";
+export type { AnimatedListProps } from "./components/signature/AnimatedList.js";
+export { AnimatedTabs } from "./components/signature/AnimatedTabs.js";
+export { AnimatedTabsContent } from "./components/signature/AnimatedTabsContent.js";
+export { AnimatedTabsList } from "./components/signature/AnimatedTabsList.js";
+export { AnimatedTabsTrigger } from "./components/signature/AnimatedTabsTrigger.js";
+export { BentoGrid } from "./components/signature/BentoGrid.js";
+export { BentoItem } from "./components/signature/BentoItem.js";
+export { BorderBeam } from "./components/signature/BorderBeam.js";
+export type { BorderBeamProps } from "./components/signature/BorderBeam.js";
+export { ComponentPreview } from "./components/signature/ComponentPreview.js";
+export type { ComponentPreviewProps } from "./components/signature/ComponentPreview.js";
+export { CopyCommand } from "./components/signature/CopyCommand.js";
+export type { CopyCommandProps } from "./components/signature/CopyCommand.js";
+export { NumberTicker } from "./components/signature/NumberTicker.js";
+export type { NumberTickerProps } from "./components/signature/NumberTicker.js";
+export { Reveal } from "./components/signature/Reveal.js";
+export type { RevealProps } from "./components/signature/Reveal.js";
+export { SpotlightCard } from "./components/signature/SpotlightCard.js";
+export type { SpotlightCardProps } from "./components/signature/SpotlightCard.js";

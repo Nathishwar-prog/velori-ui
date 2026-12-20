@@ -25,30 +25,51 @@ export function Profile() {
 ```
 
 No Tailwind, remote font or provider is required for basic components. Importing
-JavaScript does not import CSS automatically. These changes are local source work;
-install the generated `.tgz` to try this implementation before a release exists.
+JavaScript does not import CSS automatically. Install the generated `.tgz` to test
+the repository version before publishing it.
 
 ## Public entry points
 
-| Import                         | Contents                                                    |
-| ------------------------------ | ----------------------------------------------------------- |
-| `@velori/ui`                   | Core, product, overlay, navigation and signature components |
-| `@velori/ui/components/button` | Button and its types only                                   |
-| `@velori/ui/hooks`             | State, timing, storage, browser and interaction hooks       |
-| `@velori/ui/icons`             | Accessible Icon wrapper and 25 curated Lucide icons         |
-| `@velori/ui/combobox`          | Searchable React Aria Combobox                              |
-| `@velori/ui/command-palette`   | Controlled searchable command dialog                        |
-| `@velori/ui/data-table`        | Client-side sortable/filterable/paginated/selectable table  |
-| `@velori/ui/styles.css`        | Shared design tokens and scoped component CSS               |
+| Import                         | Contents                                                       |
+| ------------------------------ | -------------------------------------------------------------- |
+| `@velori/ui`                   | Actions, forms, display, navigation, overlays and signature UI |
+| `@velori/ui/components/button` | Button and its types only                                      |
+| `@velori/ui/icons`             | Accessible Icon wrapper and 25 curated Lucide icons            |
+| `@velori/ui/combobox`          | Searchable React Aria Combobox                                 |
+| `@velori/ui/command-palette`   | Controlled searchable command dialog                           |
+| `@velori/ui/data-table`        | Client-side sortable/filterable/paginated/selectable table     |
+| `@velori/ui/styles.css`        | Shared design tokens and scoped component CSS                  |
 
 Optional entry points keep their code out of a tree-shaken basic component bundle.
 Their dependencies are installed with the package; they are not optional npm peer
 installs. React and React DOM remain peers, never vendored into Velori output.
 
+## Source organization
+
+Each UI component and compound part has its own file. Props live beside the
+component. Category `index.ts` files contain exports only.
+
+| Category                     | Examples                                                             |
+| ---------------------------- | -------------------------------------------------------------------- |
+| `src/components/actions/`    | `Button.tsx`, `IconButton.tsx`, `CopyButton.tsx`, `AsyncButton.tsx`  |
+| `src/components/forms/`      | `Input.tsx`, `Field.tsx`, `Combobox.tsx`, `FileUpload.tsx`           |
+| `src/components/display/`    | `Card.tsx`, `Avatar.tsx`, `Table.tsx`, `DataTable.tsx`               |
+| `src/components/navigation/` | `Tabs.tsx`, `TabsTrigger.tsx`, `Accordion.tsx`, `Pagination.tsx`     |
+| `src/components/overlays/`   | `Dialog.tsx`, `DialogContent.tsx`, `Toast.tsx`, `CommandPalette.tsx` |
+| `src/components/signature/`  | `SpotlightCard.tsx`, `Reveal.tsx`, `NumberTicker.tsx`                |
+| `src/icons/`                 | `Icon.tsx` and the curated icon export barrel                        |
+
+This package exposes UI only. The `src/hooks` folder and `@velori/ui/hooks` entry
+have been removed. Six private helpers in `src/internal/` support component state,
+clipboard feedback, reduced motion and keyboard shortcuts; they are not a public
+hooks library and cannot be imported through package subpaths. Unused general
+hooks (storage, timers, observers, disclosure, scrolling, etc.) were deleted.
+See [migration instructions](docs/maintenance.md) before updating an application
+that imported the removed hooks entry. No replacement hooks package is assumed.
+
 ## Documentation
 
 - [Components, defaults, composition and examples](docs/components.md)
-- [Hooks and lifecycle contracts](docs/hooks.md)
 - [Design tokens and themes](docs/theming.md)
 - [React, Next.js, Vite and native forms](docs/integration.md)
 - [Accessibility and consumer responsibilities](docs/accessibility.md)
@@ -62,10 +83,11 @@ installs. React and React DOM remain peers, never vendored into Velori output.
 
 ```sh
 npm ci
+npm run build
 npm run typecheck
+npm run typecheck:examples
 npm run lint
 npm test
-npm run build
 node scripts/contrast.mjs
 npm run validate:package
 npm run test:browser

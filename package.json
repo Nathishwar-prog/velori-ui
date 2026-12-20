@@ -11,30 +11,26 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
-    "./hooks": {
-      "types": "./dist/hooks/index.d.ts",
-      "import": "./dist/hooks/index.js"
-    },
     "./styles.css": "./styles.css",
     "./icons": {
       "types": "./dist/icons/index.d.ts",
       "import": "./dist/icons/index.js"
     },
     "./components/button": {
-      "types": "./dist/components/button/index.d.ts",
-      "import": "./dist/components/button/index.js"
+      "types": "./dist/components/actions/Button.d.ts",
+      "import": "./dist/components/actions/Button.js"
     },
     "./combobox": {
-      "types": "./dist/components/combobox.d.ts",
-      "import": "./dist/components/combobox.js"
+      "types": "./dist/components/forms/Combobox.d.ts",
+      "import": "./dist/components/forms/Combobox.js"
     },
     "./data-table": {
-      "types": "./dist/components/data-table.d.ts",
-      "import": "./dist/components/data-table.js"
+      "types": "./dist/components/display/DataTable.d.ts",
+      "import": "./dist/components/display/DataTable.js"
     },
     "./command-palette": {
-      "types": "./dist/components/command-palette.d.ts",
-      "import": "./dist/components/command-palette.js"
+      "types": "./dist/components/overlays/CommandPalette.d.ts",
+      "import": "./dist/components/overlays/CommandPalette.js"
     }
   },
   "files": [

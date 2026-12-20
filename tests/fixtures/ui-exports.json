@@ -1,0 +1,882 @@
+[
+  {
+    "name": "Button",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "ButtonProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "ButtonVariant",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "ButtonSize",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "IconButton",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "ButtonGroup",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Link",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Input",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Textarea",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Label",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Field",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Checkbox",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "RadioGroup",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "RadioGroupItem",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Switch",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Select",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Slider",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "OTPInput",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Card",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Badge",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Avatar",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AvatarGroup",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Separator",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Skeleton",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Spinner",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "EmptyState",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Alert",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Progress",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "StatCard",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Table",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "TableHead",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "TableBody",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "TableRow",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "TableHeader",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "TableCell",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "TableCaption",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "FieldProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "SliderProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "OTPInputProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AvatarProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Tabs",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "TabsList",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "TabsTrigger",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "TabsContent",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Accordion",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AccordionItem",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AccordionTrigger",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AccordionContent",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Breadcrumb",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "BreadcrumbList",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "BreadcrumbItem",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Pagination",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Stepper",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Timeline",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "TimelineItem",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "PaginationProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "StepItem",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Dialog",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DialogTrigger",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DialogClose",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DialogPortal",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DialogTitle",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DialogDescription",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DialogContent",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AlertDialog",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AlertDialogTrigger",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AlertDialogPortal",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AlertDialogTitle",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AlertDialogDescription",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AlertDialogAction",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AlertDialogCancel",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AlertDialogContent",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Drawer",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DrawerTrigger",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DrawerClose",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DrawerTitle",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DrawerDescription",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DrawerContent",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Popover",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "PopoverTrigger",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "PopoverClose",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "PopoverPortal",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "PopoverAnchor",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "PopoverContent",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DropdownMenu",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DropdownMenuTrigger",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DropdownMenuPortal",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DropdownMenuGroup",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DropdownMenuContent",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DropdownMenuItem",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DropdownMenuLabel",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "DropdownMenuSeparator",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "TooltipProvider",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "TooltipRoot",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "TooltipTrigger",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "TooltipPortal",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "TooltipContent",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Tooltip",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "ToastProvider",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Toast",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "ToastTitle",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "ToastDescription",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "ToastAction",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "ToastClose",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "ToastViewport",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "CopyButton",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "PasswordInput",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "SearchInput",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "FileUpload",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AsyncButton",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "CopyButtonProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "SearchInputProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "FileUploadProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "FileRejection",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AsyncButtonProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "SpotlightCard",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "BorderBeam",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AnimatedTabs",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AnimatedTabsList",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AnimatedTabsTrigger",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AnimatedTabsContent",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "Reveal",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "NumberTicker",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "CopyCommand",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "ComponentPreview",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "BentoGrid",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "BentoItem",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AnimatedList",
+    "kind": "value",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "SpotlightCardProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "BorderBeamProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "RevealProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "NumberTickerProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "CopyCommandProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "ComponentPreviewProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "AnimatedListProps",
+    "kind": "type",
+    "import": "@velori/ui"
+  },
+  {
+    "name": "ArrowLeft",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "ArrowRight",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "ArrowUp",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "ArrowDown",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "ChevronDown",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "ChevronRight",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "Check",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "X",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "Plus",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "Minus",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "Search",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "Copy",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "ExternalLink",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "Menu",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "Settings",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "Sun",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "Moon",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "Upload",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "Download",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "Info",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "TriangleAlert",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "CircleX",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "Eye",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "EyeOff",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "LoaderCircle",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "IconProps",
+    "kind": "type",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "Icon",
+    "kind": "value",
+    "import": "@velori/ui/icons"
+  },
+  {
+    "name": "Button",
+    "kind": "value",
+    "import": "@velori/ui/components/button"
+  },
+  {
+    "name": "ButtonProps",
+    "kind": "type",
+    "import": "@velori/ui/components/button"
+  },
+  {
+    "name": "ButtonVariant",
+    "kind": "type",
+    "import": "@velori/ui/components/button"
+  },
+  {
+    "name": "ButtonSize",
+    "kind": "type",
+    "import": "@velori/ui/components/button"
+  },
+  {
+    "name": "ComboboxOption",
+    "kind": "type",
+    "import": "@velori/ui/combobox"
+  },
+  {
+    "name": "ComboboxProps",
+    "kind": "type",
+    "import": "@velori/ui/combobox"
+  },
+  {
+    "name": "Combobox",
+    "kind": "value",
+    "import": "@velori/ui/combobox"
+  },
+  {
+    "name": "DataTable",
+    "kind": "value",
+    "import": "@velori/ui/data-table"
+  },
+  {
+    "name": "DataTableColumn",
+    "kind": "type",
+    "import": "@velori/ui/data-table"
+  },
+  {
+    "name": "DataTableSort",
+    "kind": "type",
+    "import": "@velori/ui/data-table"
+  },
+  {
+    "name": "DataTableProps",
+    "kind": "type",
+    "import": "@velori/ui/data-table"
+  },
+  {
+    "name": "CommandPalette",
+    "kind": "value",
+    "import": "@velori/ui/command-palette"
+  },
+  {
+    "name": "CommandItem",
+    "kind": "type",
+    "import": "@velori/ui/command-palette"
+  },
+  {
+    "name": "CommandPaletteProps",
+    "kind": "type",
+    "import": "@velori/ui/command-palette"
+  }
+]

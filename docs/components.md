@@ -7,6 +7,15 @@ are the authoritative complete prop reference, including inherited DOM/primitive
 props. [Gallery source](../examples/App.tsx) provides real composition examples
 for each component family, and is compiled from the packed package during validation.
 
+## Finding a component
+
+Look under `src/components/<category>/<ComponentName>.tsx`. The categories are
+`actions`, `forms`, `display`, `navigation`, `overlays`, and `signature`.
+For example, Input is in `forms/Input.tsx`, DialogContent in
+`overlays/DialogContent.tsx`, and NumberTicker in `signature/NumberTicker.tsx`.
+Compound parts each have their own file. Public package imports stay the same;
+these folders describe repository organization, not additional npm subpaths.
+
 ## Shared conventions
 
 Native wrappers accept ordinary DOM attributes, `className`, and useful DOM refs.

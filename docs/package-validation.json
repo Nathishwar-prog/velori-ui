@@ -4,15 +4,15 @@
   "method": "esbuild ESM browser bundle, minified, React/ReactDOM external, Node gzip defaults; imports resolved from installed npm tarball",
   "package": {
     "filename": "velori-ui-0.1.0.tgz",
-    "compressedBytes": 59278,
-    "unpackedBytes": 271460,
-    "fileCount": 57
+    "compressedBytes": 64228,
+    "unpackedBytes": 288822,
+    "fileCount": 286
   },
   "measurements": [
     {
       "name": "button",
       "bytes": 653,
-      "gzipBytes": 412,
+      "gzipBytes": 410,
       "contributingModules": 2
     },
     {
@@ -24,14 +24,14 @@
     {
       "name": "combobox",
       "bytes": 209447,
-      "gzipBytes": 63489,
+      "gzipBytes": 63491,
       "contributingModules": 253
     },
     {
       "name": "icon",
-      "bytes": 3972,
-      "gzipBytes": 1938,
-      "contributingModules": 15
+      "bytes": 3657,
+      "gzipBytes": 1814,
+      "contributingModules": 14
     }
   ]
 }

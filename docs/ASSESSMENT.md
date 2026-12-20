@@ -1,19 +1,19 @@
-# Baseline and implementation phases
+# Repository scope and organization
 
-Baseline: @velori/ui 0.1.0, TypeScript compiler (unbundled ESM), strict mode,
-React 18/19 peers, React 19 development dependencies. Only Button and
-useDebounce existed. No repository AGENTS.md, tests, lint or playground.
-Button used React 19's ref-as-prop despite allowing React 18. Existing CSS
-uses vl-/--vl- naming and is a published side effect. No runtime dependencies.
-README contained proposed APIs and unverified compatibility language.
+The original baseline contained Button and useDebounce. Precision Studio added
+components in large category files and a public hook collection. The UI-only
+refactor requested on 20 December 2026 changes that organization:
 
-1. Preserve Button/useDebounce, use forwardRef for both peer majors, add
-   semantic tokens, scoped themes, explicit entry points and reproducible checks.
-2. Native controls and presentation; Radix primitives for overlays/navigation;
-   React Aria for searchable combobox. Public APIs compose these maintained primitives.
-3. Optional CSS/RAF effects, reduced motion, SSR-visible content.
-4. Typed lifecycle hooks, curated Lucide icons, integration examples and docs.
-5. Test real packed ESM, declarations, keyboard/a11y, SSR/hydration, tree shaking,
-   bundle measurements and browser visuals. Record actual results separately.
+- One component or compound part per .tsx file in six category folders.
+- Component props and dedicated types remain with their component.
+- Category index files are re-export barrels; cross-component implementation
+  imports target individual files to avoid cycles.
+- Root UI exports, icons, optional component subpaths and CSS are preserved.
+- Public hooks, src/hooks, and unused general hook implementations are removed.
+- Only six shared helpers needed by components remain in private src/internal.
+- Field context remains beside the forms that share it.
+- The generated API manifest now records actual category and source paths.
 
-No documentation app, publishing, remote branch writes, releases or cross-repo changes.
+The repository remains one npm library, with no documentation website,
+replacement hooks package or cross-repository changes. See maintenance.md for
+the intentional hooks removal and validation results for checks actually run.

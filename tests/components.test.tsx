@@ -33,8 +33,8 @@ import {
   NumberTicker,
   AsyncButton,
 } from "../src/index.js";
-import { Combobox } from "../src/components/combobox.js";
-import { DataTable } from "../src/components/data-table.js";
+import { Combobox } from "../src/components/forms/Combobox.js";
+import { DataTable } from "../src/components/display/DataTable.js";
 
 describe("native controls", () => {
   it("preserves refs, button types, submission and loading semantics", async () => {
@@ -285,7 +285,7 @@ describe("accessible interactions", () => {
 
 it("command palette restores focus to its external opener", async () => {
   const { CommandPalette } =
-    await import("../src/components/command-palette.js");
+    await import("../src/components/overlays/CommandPalette.js");
   const user = userEvent.setup();
   function Fixture() {
     const [open, setOpen] = useState(false);

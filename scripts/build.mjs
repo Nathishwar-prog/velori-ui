@@ -34,22 +34,10 @@ for (const [entry, value] of Object.entries(pkg.exports)) {
       kind: symbol.flags & ts.SymbolFlags.Value ? "value" : "type",
       import: "@velori/ui" + (entry === "." ? "" : entry.slice(1)),
       source: normalizedSource,
-      category:
-        entry === "./icons"
-          ? "icons"
-          : entry === "./hooks"
-            ? "hooks"
-            : normalizedSource
-                ?.split("/")
-                .pop()
-                ?.replace(/\.tsx?$/, ""),
+      category: entry === "./icons" ? "icons" : normalizedSource?.split("/")[2],
       documentation:
-        entry === "./hooks"
-          ? "docs/hooks.md"
-          : entry === "./icons"
-            ? "docs/integration.md"
-            : "docs/components.md",
-      examples: entry === "./hooks" ? ["docs/hooks.md"] : ["examples/App.tsx"],
+        entry === "./icons" ? "docs/integration.md" : "docs/components.md",
+      examples: ["examples/App.tsx"],
     });
   }
 }

@@ -17,6 +17,11 @@ const packed = JSON.parse(
 )[0];
 assert(packed.files.some((f) => f.path === "styles.css"));
 assert(
+  !packed.files.some((f) => f.path.startsWith("dist/hooks/")),
+  "Removed hooks must not ship",
+);
+assert(!JSON.parse(readFileSync("package.json")).exports["./hooks"]);
+assert(
   !packed.files.some(
     (f) => f.path.includes("node_modules") || f.path.startsWith("src/"),
   ),
@@ -59,12 +64,12 @@ const entryPoints = Object.keys(
   .map((k) => "@velori/ui" + (k === "." ? "" : k.slice(1)));
 writeFileSync(
   ".consumer/imports.mjs",
-  `import assert from 'node:assert/strict';\nimport {renderToString} from 'react-dom/server';\nimport {createElement} from 'react';\n${entryPoints.map((path, i) => `import * as entry${i} from '${path}'; assert(Object.keys(entry${i}).length>0);`).join("\n")}\nassert(renderToString(createElement(entry0.Button,null,'Packed button')).includes('Packed button'));\nconsole.log('Packed ESM imports and server render passed');\n`,
+  `import assert from 'node:assert/strict';\nimport {renderToString} from 'react-dom/server';\nimport {createElement} from 'react';\n${entryPoints.map((path, i) => `import * as entry${i} from '${path}'; assert(Object.keys(entry${i}).length>0);`).join("\n")}\nassert(renderToString(createElement(entry0.Button,null,'Packed button')).includes('Packed button'));\nawait assert.rejects(import('@velori/ui/hooks'), {code:'ERR_PACKAGE_PATH_NOT_EXPORTED'}); await assert.rejects(import('@velori/ui/internal/useControllableState'), {code:'ERR_PACKAGE_PATH_NOT_EXPORTED'}); console.log('Packed ESM imports, private boundaries and server render passed');\n`,
 );
 execFileSync("node", ["imports.mjs"], { cwd: consumer, stdio: "inherit" });
 writeFileSync(
   ".consumer/types.ts",
-  `import {Button, Field, Input} from '@velori/ui';\nimport {useDebounceValue} from '@velori/ui/hooks';\nimport {Icon, Check} from '@velori/ui/icons';\nimport {Combobox} from '@velori/ui/combobox';\nimport {DataTable} from '@velori/ui/data-table';\nimport {CommandPalette} from '@velori/ui/command-palette';\nvoid [Button, Field, Input, useDebounceValue, Icon, Check, Combobox, DataTable, CommandPalette];\n`,
+  `import {Button, Field, Input} from '@velori/ui';\nimport {Icon, Check} from '@velori/ui/icons';\nimport {Combobox} from '@velori/ui/combobox';\nimport {DataTable} from '@velori/ui/data-table';\nimport {CommandPalette} from '@velori/ui/command-palette';\nvoid [Button, Field, Input, Icon, Check, Combobox, DataTable, CommandPalette];\n`,
 );
 for (const moduleResolution of ["NodeNext", "Bundler"])
   execFileSync(
