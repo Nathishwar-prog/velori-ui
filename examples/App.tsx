@@ -1,3 +1,4 @@
+import { ThemeShowcase } from "./ThemeShowcase.js";
 import { useState } from "react";
 import {
   Button,
@@ -104,30 +105,50 @@ const members = [
 ];
 export function App() {
   const [theme, setTheme] = useState<"light" | "dark" | "system">("light");
+  const [palette, setPalette] = useState("");
   const [toast, setToast] = useState(false);
   const [command, setCommand] = useState(false);
   const [count, setCount] = useState(1240);
   const [list, setList] = useState(members);
   const [page, setPage] = useState(1);
   return (
-    <div data-vl-theme={theme} className="demo">
+    <div
+      data-vl-theme={theme}
+      data-vl-palette={palette || undefined}
+      className={`demo${palette ? " vl-theme-surface" : ""}`}
+    >
       <header>
         <div>
           <Badge>VELORI / PRECISION STUDIO</Badge>
           <h1>Details make the difference.</h1>
           <p>Considered surfaces. Clear interactions. Room to create.</p>
         </div>
-        <Select
-          aria-label="Gallery theme"
-          value={theme}
-          onChange={(e) => setTheme(e.target.value as typeof theme)}
-        >
-          <option value="light">Light</option>
-          <option value="dark">Dark</option>
-          <option value="system">System</option>
-        </Select>
+        <div className="demo-stack">
+          <Select
+            aria-label="Gallery palette"
+            value={palette}
+            onChange={(e) => setPalette(e.target.value)}
+          >
+            <option value="">Precision Studio</option>
+            <option value="glacier">Glacier Blue</option>
+            <option value="cherry">Cherry Cola</option>
+            <option value="aqua">Tropical Aqua</option>
+            <option value="lavender">Lavender</option>
+            <option value="pistachio">Pistachio</option>
+          </Select>
+          <Select
+            aria-label="Gallery theme"
+            value={theme}
+            onChange={(e) => setTheme(e.target.value as typeof theme)}
+          >
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+            <option value="system">System</option>
+          </Select>
+        </div>
       </header>
       <main>
+        <ThemeShowcase />
         <Breadcrumb>
           <BreadcrumbList>
             <BreadcrumbItem>

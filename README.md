@@ -28,6 +28,29 @@ No Tailwind, remote font or provider is required for basic components. Importing
 JavaScript does not import CSS automatically. Install the generated `.tgz` to test
 the repository version before publishing it.
 
+## Chromatic collection
+
+Five opt-in palettes: **Glacier Blue, Cherry Cola, Tropical Aqua, Lavender, Pistachio**.
+Glossy buttons, sheen/lift/glow effects, pointer-lit cards, focus halos, and coordinated
+navigation/overlay motion. Existing Precision Studio styling stays available.
+
+```tsx
+import "@velori/ui/styles.css";
+import "@velori/ui/themes.css";
+import { ThemeSurface, Button, Card } from "@velori/ui";
+
+<ThemeSurface palette="aqua" theme="dark" motion="expressive">
+  <Card effect="lift">
+    <Button effect="sheen">Create something great</Button>
+  </Card>
+</ThemeSurface>;
+```
+
+See [theme API and examples](docs/chromatic-themes.md), the
+[React Bits design review](docs/react-bits-review.md), and
+[interactive showcase source](examples/ThemeShowcase.tsx).
+These additions require a release containing this source or a locally packed build.
+
 ## Public entry points
 
 | Import                         | Contents                                                       |
@@ -38,6 +61,7 @@ the repository version before publishing it.
 | `@velori/ui/combobox`          | Searchable React Aria Combobox                                 |
 | `@velori/ui/command-palette`   | Controlled searchable command dialog                           |
 | `@velori/ui/data-table`        | Client-side sortable/filterable/paginated/selectable table     |
+| `@velori/ui/themes.css`        | Optional chromatic palettes and interaction effects            |
 | `@velori/ui/styles.css`        | Shared design tokens and scoped component CSS                  |
 
 Optional entry points keep their code out of a tree-shaken basic component bundle.

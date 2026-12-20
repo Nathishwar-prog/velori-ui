@@ -1,5 +1,12 @@
 # Maintenance, migration and releases
 
+## Chromatic addition
+
+No component was renamed or removed. Import themes.css after styles.css and use
+ThemeSurface to opt in. Button.effect and Card.effect are additive. Existing
+SpotlightCard now derives its default highlight from the current primary token.
+The repository version is unchanged; no npm publish is part of this work.
+
 ## UI-only refactor: breaking hooks removal
 
 Component names, props, styles, and documented public component import paths are

@@ -1,5 +1,5 @@
 "use client";
-import type { ComponentPropsWithoutRef } from "react";
+import type { ComponentPropsWithoutRef, CSSProperties } from "react";
 import { forwardRef } from "react";
 import { useReducedMotion } from "../../internal/useReducedMotion.js";
 import { cx } from "../../utils/classes.js";
@@ -7,11 +7,21 @@ import { Card } from "../display/Card.js";
 
 export interface SpotlightCardProps extends ComponentPropsWithoutRef<"div"> {
   effect?: boolean;
+  /** CSS color used for the pointer highlight. Defaults to the current accent. */
+  spotlightColor?: string;
 }
 
 export const SpotlightCard = forwardRef<HTMLDivElement, SpotlightCardProps>(
   function SpotlightCard(
-    { effect = true, className, onPointerMove, onPointerLeave, ...props },
+    {
+      effect = true,
+      spotlightColor,
+      style,
+      className,
+      onPointerMove,
+      onPointerLeave,
+      ...props
+    },
     ref,
   ) {
     const reduced = useReducedMotion();
@@ -19,6 +29,9 @@ export const SpotlightCard = forwardRef<HTMLDivElement, SpotlightCardProps>(
       <Card
         {...props}
         ref={ref}
+        style={
+          { "--vl-spotlight-color": spotlightColor, ...style } as CSSProperties
+        }
         className={cx(
           "vl-spotlight",
           effect && !reduced && "vl-spotlight-enabled",

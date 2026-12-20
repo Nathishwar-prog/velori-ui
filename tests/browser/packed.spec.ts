@@ -90,7 +90,7 @@ test("reduced motion and forced colors preserve controls", async ({ page }) => {
   await page.goto("/");
   expect(
     await page
-      .locator(".vl-border-beam")
+      .locator('.vl-border-beam[data-animated="true"]')
       .evaluate((el) => getComputedStyle(el, "::after").animationName),
   ).toBe("none");
   await page.getByRole("button", { name: "Open dialog", exact: true }).click();

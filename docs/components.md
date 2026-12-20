@@ -185,3 +185,8 @@ ComponentPreview width is capped by its container; it does not emulate an iframe
 or independent CSS viewport/media queries. Use a real narrow browser for testing.
 NumberTicker uses tabular numerals; applications can reserve min-width for large
 changes. Explicit locale avoids server/client locale mismatch.
+
+## Chromatic collection
+
+See [Chromatic themes](chromatic-themes.md) for ThemeSurface, Button.effect,
+Card.effect, SpotlightCard.spotlightColor, palette tokens and live examples.

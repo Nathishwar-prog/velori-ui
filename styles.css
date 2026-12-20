@@ -1023,7 +1023,11 @@
   border-radius: inherit;
   background: radial-gradient(
     240px circle at var(--vl-pointer-x, 50%) var(--vl-pointer-y, 50%),
-    rgb(112 87 232 / 9%),
+    color-mix(
+      in srgb,
+      var(--vl-spotlight-color, var(--vl-primary)) 12%,
+      transparent
+    ),
     transparent
   );
   opacity: 0;

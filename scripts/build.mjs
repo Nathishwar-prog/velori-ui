@@ -2,6 +2,7 @@ import { rmSync, writeFileSync, readFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { relative } from "node:path";
 import ts from "typescript";
+execFileSync("node", ["scripts/themes.mjs"], { stdio: "inherit" });
 rmSync("dist", { recursive: true, force: true });
 execFileSync("node", ["node_modules/typescript/bin/tsc"], { stdio: "inherit" });
 const config = ts.readConfigFile("tsconfig.json", ts.sys.readFile);

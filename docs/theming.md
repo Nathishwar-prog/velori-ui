@@ -61,3 +61,8 @@ and skips JS reveal/ticker/list motion. Forced-colors retains borders, focus
 outlines and active states. Logical properties support RTL; pass `dir="rtl"`
 to Radix roots when their keyboard direction matters. A themed portal must be
 inside the theme scope or have matching tokens applied explicitly.
+
+## Chromatic collection
+
+See [Chromatic themes](chromatic-themes.md) for ThemeSurface, Button.effect,
+Card.effect, SpotlightCard.spotlightColor, palette tokens and live examples.

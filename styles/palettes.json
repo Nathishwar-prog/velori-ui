@@ -1,0 +1,21 @@
+{
+  "glacier": ["#0A1F44", "#0D3E7C", "#1579E6", "#5BAFF9", "#B9DEFF", "#EAF6FF"],
+  "cherry": ["#2B010B", "#540012", "#8F001A", "#D4193C", "#FF6B7A", "#FFE7EA"],
+  "aqua": ["#004D4D", "#007E7A", "#00B3A6", "#34DCC7", "#A6F4EA", "#E8FFFB"],
+  "lavender": [
+    "#4B2E83",
+    "#6C44D9",
+    "#9671F6",
+    "#BCA6FF",
+    "#DDD0FF",
+    "#F5F2FF"
+  ],
+  "pistachio": [
+    "#1B3B1A",
+    "#2E5D2C",
+    "#5B8F43",
+    "#8FCF6A",
+    "#C7E9A5",
+    "#F3FBE6"
+  ]
+}

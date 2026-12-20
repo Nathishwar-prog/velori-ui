@@ -14,7 +14,8 @@ it("keeps every UI public name and import path while removing the hooks entry", 
   ) as typeof current;
   const keys = (entries: typeof current) =>
     entries.map((e) => `${e.import}:${e.kind}:${e.name}`).sort();
-  expect(keys(current)).toEqual(keys(previous));
+  expect(keys(current)).toEqual(expect.arrayContaining(keys(previous)));
+  expect(new Set(keys(current)).size).toBe(current.length);
   expect(existsSync("src/hooks")).toBe(false);
   const pkg = JSON.parse(readFileSync("package.json", "utf8"));
   expect(pkg.exports["./hooks"]).toBeUndefined();

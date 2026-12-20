@@ -1,6 +1,6 @@
 # Validation record
 
-UI-only source refactor review, 20 December 2026. No npm publish, tag, release
+Chromatic themes and UI-only source review, 20 December 2026. No npm publish, tag, release
 or documentation-repository modification was performed. The repository refactor
 is intended for GitHub main under the existing push authorization.
 
@@ -11,12 +11,12 @@ is intended for GitHub main under the existing push authorization.
 | Strict library typecheck                            | Passed                                                                                         |
 | Tests and gallery typecheck (`tsconfig.check.json`) | Passed                                                                                         |
 | ESLint                                              | Passed                                                                                         |
-| Unit and interaction suite                          | 22 passed in 3 files                                                                           |
+| Unit and interaction suite                          | 25 passed in 4 files                                                                           |
 | Production unbundled ESM build/declarations         | Passed                                                                                         |
 | Packed ESM public entry imports and server render   | Passed with React 19.3.1                                                                       |
 | Packed declaration resolution                       | Passed with TypeScript 5.9.3, Bundler and NodeNext modes                                       |
-| Browser suite                                       | 3 passed with React 19.3.1                                                                     |
-| Contrast token calculations                         | 15 pairs passed; normal text >=4.5:1, active control boundaries >=3:1                          |
+| Browser suite                                       | 7 passed with React 19.3.1                                                                     |
+| Contrast token calculations                         | 15 base pairs + 400 theme/gradient/effect pairs passed; text >=4.5:1, control boundaries >=3:1 |
 | Browser axe scans                                   | Zero violations in gallery at 390px and 1440px, light and dark, after theme transitions settle |
 | SSR/hydration                                       | Gallery from installed tarball hydrated without reported recoverable errors or browser errors  |
 | Reduced motion / forced colors                      | Browser checks passed, static beam fallback and usable dialog                                  |
@@ -38,13 +38,25 @@ scoped dark popup styling, focus-preserving keyed reorder, narrow/wide overflow,
 axe scans including color contrast, reduced motion and forced colors. Screenshots
 cover both themes at 390×1000 and 1440×1000, including error, loading, disabled,
 focus, and long-tab-label states. The earlier implementation review visually inspected both themes and widths,
-including a nested light ComponentPreview within a dark container. This refactor
-changes source organization, not component styling.
+including a nested light ComponentPreview within a dark container. The chromatic addition has its own checks and visual review below.
 
 The environment's system Chromium launcher pointed to a missing binary and the
 Playwright download endpoint returned 403. A separate temporary
 `@sparticuz/chromium` 158.0.1 installation supplied a real browser for the tests. It is
 not a package dependency. Set `VELORI_CHROMIUM` to a usable local Chromium path.
+
+## Chromatic collection checks
+
+All five palettes passed axe scans in both light and dark modes, both in the new
+studio and across the existing gallery. Tests verify system appearance, theme
+isolation, hover movement, disabled buttons remaining still, tab keyboard use,
+CSS-motion opt-out, reduced motion, forced colors, touch fallback, and no 390px
+horizontal overflow. Packed CSS is compared with repository output.
+
+Visual review covered Glacier dark desktop/mobile, Cherry dark desktop, and Aqua
+light desktop. Automated screenshots cover all ten palette/mode combinations.
+Not every component state received a separate manual visual review. No new motion
+runtime dependency or public hook was added.
 
 ## Bundle measurements
 
@@ -55,8 +67,8 @@ supporting JavaScript, exclude shared CSS and React, and are not whole-app sizes
 
 | Consumer entry         | Minified bytes | Gzip bytes |
 | ---------------------- | -------------: | ---------: |
-| Button from root       |            653 |        410 |
-| Button subpath         |            653 |        409 |
+| Button from root       |            681 |        428 |
+| Button subpath         |            681 |        426 |
 | Combobox subpath       |        209,447 |     63,491 |
 | One curated Check icon |          3,657 |      1,814 |
 

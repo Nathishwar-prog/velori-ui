@@ -137,3 +137,10 @@ export { Reveal } from "./components/signature/Reveal.js";
 export type { RevealProps } from "./components/signature/Reveal.js";
 export { SpotlightCard } from "./components/signature/SpotlightCard.js";
 export type { SpotlightCardProps } from "./components/signature/SpotlightCard.js";
+
+export { ThemeSurface } from "./components/display/ThemeSurface.js";
+export type {
+  ThemeSurfaceProps,
+  ThemePalette,
+} from "./components/display/ThemeSurface.js";
+export type { CardProps } from "./components/display/Card.js";

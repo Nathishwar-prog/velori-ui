@@ -1,0 +1,294 @@
+/* Original Velori interaction treatments. CSS only; no animation dependency. */
+.vl-theme-surface {
+  color: var(--vl-fg);
+  background: var(--vl-canvas);
+  font-family: var(--vl-font);
+  line-height: var(--vl-leading);
+  --vl-effect-distance: -3px;
+  --vl-effect-duration: 240ms;
+  --vl-effect-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+[data-vl-motion="subtle"] {
+  --vl-effect-distance: -1px;
+  --vl-effect-duration: 160ms;
+}
+[data-vl-motion="none"] {
+  --vl-effect-distance: 0px;
+  --vl-effect-duration: 0ms;
+}
+.vl-theme-surface
+  :where(
+    .vl-card,
+    .vl-dialog,
+    .vl-popover,
+    .vl-menu,
+    .vl-toast,
+    .vl-upload,
+    .vl-component-preview
+  ) {
+  box-shadow:
+    0 12px 36px color-mix(in srgb, var(--vl-palette-1) 8%, transparent),
+    inset 0 1px color-mix(in srgb, var(--vl-fg) 6%, transparent);
+}
+.vl-theme-surface :where(.vl-button-primary, .vl-button-secondary) {
+  background-image: linear-gradient(180deg, transparent, rgb(0 0 0 / 8%));
+  box-shadow:
+    inset 0 1px rgb(255 255 255 / 18%),
+    0 3px 8px rgb(0 0 0 / 10%);
+}
+.vl-theme-surface .vl-button-primary {
+  background-image: linear-gradient(
+    155deg,
+    var(--vl-primary),
+    var(--vl-primary-hover)
+  );
+}
+.vl-theme-surface .vl-button-primary:not(:disabled):active {
+  background-image: none;
+}
+:where(.vl-theme-surface) .vl-button,
+.vl-button[data-vl-effect] {
+  position: relative;
+  isolation: isolate;
+  transition:
+    background-color var(--vl-effect-duration, 240ms),
+    color var(--vl-effect-duration, 240ms),
+    border-color var(--vl-effect-duration, 240ms),
+    box-shadow var(--vl-effect-duration, 240ms),
+    translate var(--vl-effect-duration, 240ms) var(--vl-effect-ease, ease);
+}
+:where(.vl-theme-surface) .vl-button:not([data-vl-effect]),
+.vl-button[data-vl-effect="sheen"] {
+  overflow: hidden;
+}
+:where(.vl-theme-surface) .vl-button:not([data-vl-effect])::after,
+.vl-button[data-vl-effect="sheen"]::after {
+  content: "";
+  position: absolute;
+  inset: -50%;
+  pointer-events: none;
+  z-index: -1;
+  background: linear-gradient(
+    110deg,
+    transparent 40%,
+    rgb(255 255 255 / 4%) 50%,
+    transparent 60%
+  );
+  transform: translateX(-70%);
+  transition: transform var(--vl-effect-duration, 500ms)
+    var(--vl-effect-ease, ease);
+}
+.vl-button[data-vl-effect="glow"]:focus-visible {
+  box-shadow: 0 0 0 5px
+    color-mix(
+      in srgb,
+      var(--vl-effect-color, var(--vl-primary)) 16%,
+      transparent
+    );
+}
+.vl-card[data-vl-effect],
+.vl-theme-surface .vl-card {
+  transition:
+    translate var(--vl-effect-duration, 240ms) var(--vl-effect-ease, ease),
+    border-color var(--vl-effect-duration, 240ms),
+    box-shadow var(--vl-effect-duration, 240ms);
+}
+.vl-theme-surface
+  :where(.vl-input, .vl-textarea, .vl-select, .vl-upload):focus-within {
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--vl-focus) 12%, transparent);
+  border-color: var(--vl-focus);
+}
+.vl-theme-surface
+  :where(.vl-input, .vl-textarea, .vl-select)[aria-invalid="true"] {
+  border-color: var(--vl-danger);
+}
+.vl-theme-surface
+  :where(
+    .vl-tabs-trigger,
+    .vl-accordion-trigger,
+    .vl-menu-item,
+    .vl-link,
+    .vl-upload,
+    .vl-avatar
+  ) {
+  transition:
+    background-color var(--vl-effect-duration),
+    color var(--vl-effect-duration),
+    box-shadow var(--vl-effect-duration),
+    border-color var(--vl-effect-duration);
+}
+.vl-theme-surface .vl-tabs-trigger[data-state="active"],
+.vl-theme-surface .vl-tab-indicator {
+  box-shadow:
+    inset 0 -2px var(--vl-primary),
+    0 2px 6px rgb(0 0 0 / 6%);
+}
+.vl-theme-surface .vl-animated-tabs > .vl-tabs-trigger[data-state="active"] {
+  box-shadow: none;
+}
+.vl-theme-surface .vl-slider-thumb {
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--vl-primary) 12%, transparent);
+}
+.vl-theme-surface .vl-progress::-webkit-progress-value {
+  background: linear-gradient(
+    90deg,
+    var(--vl-primary),
+    var(--vl-primary-hover)
+  );
+}
+.vl-theme-surface .vl-progress::-moz-progress-bar {
+  background: linear-gradient(
+    90deg,
+    var(--vl-primary),
+    var(--vl-primary-hover)
+  );
+}
+.vl-theme-surface .vl-spotlight::before {
+  background: radial-gradient(
+    300px circle at var(--vl-pointer-x, 50%) var(--vl-pointer-y, 50%),
+    color-mix(
+      in srgb,
+      var(--vl-spotlight-color, var(--vl-effect-color)) 6%,
+      transparent
+    ),
+    transparent 75%
+  );
+}
+.vl-theme-surface
+  :where(
+    .vl-dialog,
+    .vl-menu,
+    .vl-popover,
+    .vl-tooltip,
+    .vl-toast
+  )[data-state="open"] {
+  animation: vl-surface-enter var(--vl-effect-duration) var(--vl-effect-ease)
+    both;
+}
+@keyframes vl-surface-enter {
+  from {
+    opacity: 0;
+    translate: 0 6px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  :where(.vl-theme-surface)
+    .vl-button:not([data-vl-effect]):not(:disabled):not(
+      [aria-busy="true"]
+    ):hover::after,
+  .vl-button[data-vl-effect="sheen"]:not(:disabled):not(
+      [aria-busy="true"]
+    ):hover::after {
+    transform: translateX(70%);
+  }
+  :where(.vl-theme-surface)
+    .vl-button:not([data-vl-effect]):not(:disabled):not(
+      [aria-busy="true"]
+    ):hover,
+  .vl-button:is([data-vl-effect="lift"], [data-vl-effect="sheen"]):not(
+      :disabled
+    ):not([aria-busy="true"]):hover {
+    translate: 0 var(--vl-effect-distance, -2px);
+  }
+  .vl-button[data-vl-effect="glow"]:not(:disabled):not(
+      [aria-busy="true"]
+    ):hover,
+  .vl-card[data-vl-effect="glow"]:hover {
+    box-shadow:
+      0 0 0 1px var(--vl-control-border),
+      0 8px 30px
+        color-mix(
+          in srgb,
+          var(--vl-effect-color, var(--vl-primary)) 18%,
+          transparent
+        );
+  }
+  .vl-card[data-vl-effect="lift"]:hover {
+    translate: 0 var(--vl-effect-distance, -3px);
+    box-shadow: 0 14px 32px
+      color-mix(
+        in srgb,
+        var(--vl-effect-color, var(--vl-primary)) 14%,
+        transparent
+      );
+  }
+  .vl-theme-surface :where(.vl-spotlight-enabled, .vl-upload):hover {
+    border-color: var(--vl-control-border);
+  }
+  .vl-theme-surface
+    :where(.vl-tabs-trigger, .vl-accordion-trigger):not(:disabled):hover {
+    background-color: var(--vl-muted);
+  }
+  .vl-theme-surface .vl-table tbody tr:hover {
+    background-color: var(--vl-muted);
+  }
+  .vl-theme-surface .vl-link:hover {
+    text-decoration-thickness: 2px;
+  }
+}
+.vl-button[data-vl-effect]:not(:disabled):active,
+.vl-theme-surface .vl-button:not(:disabled):active {
+  translate: 0 0;
+}
+.vl-card[data-vl-effect]:focus-within {
+  border-color: var(--vl-focus);
+}
+/* Opting out at a scope disables all CSS motion, including existing signature effects. */
+[data-vl-motion="none"] :is([class^="vl-"], [class*=" vl-"]),
+[data-vl-motion="none"] :is([class^="vl-"], [class*=" vl-"])::before,
+[data-vl-motion="none"] :is([class^="vl-"], [class*=" vl-"])::after {
+  animation: none !important;
+  transition: none !important;
+  translate: none !important;
+}
+[data-vl-motion="none"] .vl-button::after {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .vl-theme-surface :is([class^="vl-"], [class*=" vl-"]),
+  .vl-theme-surface :is([class^="vl-"], [class*=" vl-"])::before,
+  .vl-theme-surface :is([class^="vl-"], [class*=" vl-"])::after,
+  [data-vl-effect],
+  [data-vl-effect]::after {
+    animation: none !important;
+    transition: none !important;
+    translate: none !important;
+  }
+  .vl-theme-surface .vl-button::after,
+  .vl-button[data-vl-effect]::after {
+    display: none;
+  }
+}
+@media (forced-colors: active) {
+  .vl-theme-surface {
+    background: Canvas;
+    color: CanvasText;
+  }
+  .vl-theme-surface .vl-button,
+  .vl-button[data-vl-effect] {
+    background-image: none;
+    box-shadow: none;
+    border-color: ButtonText;
+  }
+  .vl-theme-surface .vl-button::after,
+  [data-vl-effect]::after {
+    display: none;
+  }
+  .vl-theme-surface
+    :where(.vl-card, .vl-dialog, .vl-popover, .vl-menu, .vl-toast) {
+    box-shadow: none;
+    border-color: CanvasText;
+  }
+  .vl-theme-surface
+    :where(
+      .vl-tabs-trigger[data-state="active"],
+      .vl-menu-item[data-highlighted]
+    ) {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+}

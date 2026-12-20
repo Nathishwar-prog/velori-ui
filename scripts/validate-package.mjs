@@ -16,6 +16,7 @@ const packed = JSON.parse(
   execFileSync("npm", ["pack", "--json"], { encoding: "utf8" }),
 )[0];
 assert(packed.files.some((f) => f.path === "styles.css"));
+assert(packed.files.some((f) => f.path === "themes.css"));
 assert(
   !packed.files.some((f) => f.path.startsWith("dist/hooks/")),
   "Removed hooks must not ship",
@@ -57,10 +58,14 @@ assert.equal(
   readFileSync(".consumer/node_modules/@velori/ui/styles.css", "utf8"),
   readFileSync("styles.css", "utf8"),
 );
+assert.equal(
+  readFileSync(".consumer/node_modules/@velori/ui/themes.css", "utf8"),
+  readFileSync("themes.css", "utf8"),
+);
 const entryPoints = Object.keys(
   JSON.parse(readFileSync("package.json")).exports,
 )
-  .filter((k) => k !== "./styles.css")
+  .filter((k) => !k.endsWith(".css"))
   .map((k) => "@velori/ui" + (k === "." ? "" : k.slice(1)));
 writeFileSync(
   ".consumer/imports.mjs",
@@ -99,6 +104,10 @@ for (const [name, source] of [
   [
     "combobox",
     `import {Combobox} from '@velori/ui/combobox'; console.log(Combobox);`,
+  ],
+  [
+    "theme-surface",
+    `import {ThemeSurface} from '@velori/ui'; console.log(ThemeSurface);`,
   ],
   ["icon", `import {Check} from '@velori/ui/icons'; console.log(Check);`],
 ]) {
@@ -151,7 +160,7 @@ await build({
 });
 writeFileSync(
   ".consumer/browser/ssr.tsx",
-  `import {renderToString} from 'react-dom/server'; import {App} from './App.js'; import {writeFileSync} from 'node:fs'; const markup=renderToString(<App/>); writeFileSync('site/index.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Velori Precision Studio</title><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/demo.css"></head><body><div id="root">'+markup+'</div><script type="module" src="/client.js"></script></body></html>');`,
+  `import {renderToString} from 'react-dom/server'; import {App} from './App.js'; import {writeFileSync} from 'node:fs'; const markup=renderToString(<App/>); writeFileSync('site/index.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Velori Precision Studio</title><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/themes.css"><link rel="stylesheet" href="/demo.css"></head><body><div id="root">'+markup+'</div><script type="module" src="/client.js"></script></body></html>');`,
 );
 await build({
   absWorkingDir: consumer,
@@ -167,6 +176,10 @@ execFileSync("node", ["ssr.mjs"], { cwd: consumer, stdio: "inherit" });
 cpSync(
   ".consumer/node_modules/@velori/ui/styles.css",
   ".consumer/site/styles.css",
+);
+cpSync(
+  ".consumer/node_modules/@velori/ui/themes.css",
+  ".consumer/site/themes.css",
 );
 cpSync("examples/demo.css", ".consumer/site/demo.css");
 const pkgdir = resolve(".consumer/node_modules/@velori/ui/dist");
@@ -195,6 +208,12 @@ const report = {
     unpackedBytes: packed.unpackedSize,
     fileCount: packed.files.length,
   },
+  stylesheets: ["styles.css", "themes.css"].map((name) => {
+    const bytes = readFileSync(
+      resolve(consumer, "node_modules/@velori/ui", name),
+    );
+    return { name, bytes: bytes.length, gzipBytes: gzipSync(bytes).length };
+  }),
   measurements,
 };
 writeFileSync(

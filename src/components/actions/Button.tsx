@@ -8,6 +8,8 @@ export type ButtonVariant =
 export type ButtonSize = "xs" | "sm" | "md" | "lg" | "xl" | "icon";
 
 export interface ButtonProps extends ComponentPropsWithRef<"button"> {
+  /** Opt-in hover treatment; disabled/loading buttons remain still. */
+  effect?: "none" | "sheen" | "lift" | "glow";
   variant?: ButtonVariant;
   size?: ButtonSize;
   loading?: boolean;
@@ -22,6 +24,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
   function Button(
     {
       variant = "primary",
+      effect,
       size = "md",
       loading = false,
       loadingText,
@@ -55,6 +58,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
         ref={ref}
         type={type}
         className={classes}
+        data-vl-effect={effect}
         disabled={disabled || loading}
         aria-busy={loading || props["aria-busy"] || undefined}
       >

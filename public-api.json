@@ -1485,6 +1485,50 @@
     ]
   },
   {
+    "name": "ThemeSurface",
+    "kind": "value",
+    "import": "@velori/ui",
+    "source": "src/components/display/ThemeSurface.tsx",
+    "category": "display",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ThemeSurfaceProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/display/ThemeSurface.tsx",
+    "category": "display",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "ThemePalette",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/display/ThemeSurface.tsx",
+    "category": "display",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
+    "name": "CardProps",
+    "kind": "type",
+    "import": "@velori/ui",
+    "source": "src/components/display/Card.tsx",
+    "category": "display",
+    "documentation": "docs/components.md",
+    "examples": [
+      "examples/App.tsx"
+    ]
+  },
+  {
     "name": "ArrowDown",
     "kind": "value",
     "import": "@velori/ui/icons",

@@ -3,22 +3,34 @@
   "react": "19.3.1",
   "method": "esbuild ESM browser bundle, minified, React/ReactDOM external, Node gzip defaults; imports resolved from installed npm tarball",
   "package": {
-    "filename": "velori-ui-0.1.0.tgz",
-    "compressedBytes": 64228,
-    "unpackedBytes": 288822,
-    "fileCount": 286
+    "filename": "velori-ui-2.0.0.tgz",
+    "compressedBytes": 79679,
+    "unpackedBytes": 391657,
+    "fileCount": 293
   },
+  "stylesheets": [
+    {
+      "name": "styles.css",
+      "bytes": 24409,
+      "gzipBytes": 5361
+    },
+    {
+      "name": "themes.css",
+      "bytes": 18044,
+      "gzipBytes": 3333
+    }
+  ],
   "measurements": [
     {
       "name": "button",
-      "bytes": 653,
-      "gzipBytes": 410,
+      "bytes": 681,
+      "gzipBytes": 428,
       "contributingModules": 2
     },
     {
       "name": "button-subpath",
-      "bytes": 653,
-      "gzipBytes": 409,
+      "bytes": 681,
+      "gzipBytes": 426,
       "contributingModules": 2
     },
     {
@@ -26,6 +38,12 @@
       "bytes": 209447,
       "gzipBytes": 63491,
       "contributingModules": 253
+    },
+    {
+      "name": "theme-surface",
+      "bytes": 363,
+      "gzipBytes": 250,
+      "contributingModules": 3
     },
     {
       "name": "icon",

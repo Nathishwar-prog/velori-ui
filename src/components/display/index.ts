@@ -23,3 +23,7 @@ export { TableCell } from "./TableCell.js";
 export { TableHead } from "./TableHead.js";
 export { TableHeader } from "./TableHeader.js";
 export { TableRow } from "./TableRow.js";
+
+export { ThemeSurface } from "./ThemeSurface.js";
+export type { ThemeSurfaceProps, ThemePalette } from "./ThemeSurface.js";
+export type { CardProps } from "./Card.js";
